@@ -42,6 +42,12 @@ olog_url: "http://localhost:4180/Olog"
 # Olog web client, as seen from the browser
 olog_webclient_url: "http://localhost:3000"
 
+# REST API of the save-and-restore service the client uses (the Phoebus
+# client default path, on port 8081 instead of 8080). The
+# phoebus_save_restore role uses the same variable name, so setting it in a
+# setup file configures client and service.
+save_restore_url: "http://localhost:8081/save-restore"
+
 # Documentation build: virtualenv location, and the distro's Python package
 # to use where the system python3 is older than 3.11 (Rocky 9, Ubuntu 22.04)
 phoebus_docs_src: "/opt/epics-tools/lib/phoebus/docs"

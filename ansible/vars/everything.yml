@@ -21,6 +21,7 @@ phoebus_alarm: true
 phoebus_alarm_logger: true
 phoebus_olog: true
 phoebus_olog_webclient: true
+phoebus_save_restore: true
 oac_tree: true
 archiver_appliance: true
 docker: true
