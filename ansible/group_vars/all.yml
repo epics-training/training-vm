@@ -16,6 +16,7 @@ mongodb: false
 phoebus_olog: false
 phoebus_olog_webclient: false
 channelfinder: false
+recceiver: false
 oac_tree: false
 archiver_appliance: false
 bluesky: false

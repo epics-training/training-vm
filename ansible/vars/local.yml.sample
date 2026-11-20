@@ -23,6 +23,7 @@ m_stream: true
 # phoebus_olog_webclient: true
 # phoebus_save_restore: true
 # channelfinder: true
+# recceiver: true
 # archiver_appliance: true
 # docker: true
 # bluesky: true

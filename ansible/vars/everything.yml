@@ -24,6 +24,7 @@ phoebus_olog: true
 phoebus_olog_webclient: true
 phoebus_save_restore: true
 channelfinder: true
+recceiver: true
 oac_tree: true
 archiver_appliance: true
 docker: true

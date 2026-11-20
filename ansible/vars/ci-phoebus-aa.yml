@@ -1,7 +1,7 @@
 ---
 # Overrides for CI testing on GitHub Actions
 
-# Phoebus, Alarm System, ChannelFinder, Archiver Appliance
+# Phoebus, Alarm System, ChannelFinder/RecSync, Archiver Appliance
 # and dependencies
 
 m_base: true
@@ -12,6 +12,7 @@ phoebus_olog: true
 phoebus_olog_webclient: true
 phoebus_save_restore: true
 channelfinder: true
+recceiver: true
 archiver_appliance: true
 
 in_container: false
