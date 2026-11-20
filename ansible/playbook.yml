@@ -220,6 +220,13 @@
       when: phoebus_save_restore is defined and phoebus_save_restore | bool
       tags: phoebus_save_restore
 
+    # Pulls in the elasticsearch role as a dependency
+    - name: ChannelFinder
+      include_role:
+        name: channelfinder
+      when: channelfinder is defined and channelfinder | bool
+      tags: channelfinder
+
     - name: OAC Tree
       include_role:
         name: oac_tree
