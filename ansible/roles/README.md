@@ -51,7 +51,7 @@ Built by the `phoebus` role and pulls in `phoebus_alarm` (alarm server, Kafka).
 
 ### phoebus_olog
 Olog electronic logbook service (REST API) as a systemd service:
-built with Maven from its release tar (Maven from the `phoebus` role), log entries
+built with Maven (`maven` role) from its release tar, log entries
 stored in Elasticsearch (`elasticsearch` role), attachments in MongoDB
 (`mongodb` role), both dependencies.
 Plain HTTP at `olog_url` (default `http://localhost:4180/Olog`, shared with
@@ -150,6 +150,9 @@ One-off role called at the first run in a freshly provisioned VM.
 
 ### java
 Java SDK needed for Phoebus and Services.
+
+### maven
+Apache Maven to build Phoebus and the ChannelFinder service.
 
 # Writing architecture-independent roles
 
