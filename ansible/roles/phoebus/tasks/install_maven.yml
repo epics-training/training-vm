@@ -15,6 +15,11 @@
     creates: "{{ mvn_home }}/bin/mvn"
     extra_opts:
       - --strip-components=1
+  register: phoebus_maven_download
+  # archive.apache.org downloads occasionally fail with network errors
+  retries: 3
+  delay: 10
+  until: phoebus_maven_download is succeeded
 
 # Configure proxies for maven (if required)
 - name: Clear existing proxy configuration
