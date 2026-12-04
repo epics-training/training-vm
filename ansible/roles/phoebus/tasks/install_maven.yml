@@ -9,14 +9,17 @@
 - name: "Install apache-maven-{{ mvn_version }}"
   become: true
   ansible.builtin.unarchive:
-    src: "https://archive.apache.org/dist/maven/maven-3/{{ mvn_version }}/binaries/apache-maven-{{ mvn_version }}-bin.tar.gz"
+    # Maven Central has the same release archives as archive.apache.org,
+    # served through a CDN - archive.apache.org is often unreachable from CI
+    src: "https://repo.maven.apache.org/maven2/org/apache/maven/\
+      apache-maven/{{ mvn_version }}/apache-maven-{{ mvn_version }}-bin.tar.gz"
     dest: "{{ mvn_home }}"
     remote_src: true
     creates: "{{ mvn_home }}/bin/mvn"
     extra_opts:
       - --strip-components=1
   register: phoebus_maven_download
-  # archive.apache.org downloads occasionally fail with network errors
+  # downloads occasionally fail with network errors
   retries: 3
   delay: 10
   until: phoebus_maven_download is succeeded
