@@ -13,6 +13,7 @@
 m_base: true
 m_asyn: true
 m_stream: true
+# m_reccaster: true
 
 # Services
 # phoebus: true
@@ -21,6 +22,8 @@ m_stream: true
 # phoebus_olog: true
 # phoebus_olog_webclient: true
 # phoebus_save_restore: true
+# channelfinder: true
+# recceiver: true
 # archiver_appliance: true
 # docker: true
 # bluesky: true

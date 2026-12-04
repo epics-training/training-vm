@@ -14,9 +14,6 @@ phoebus_java_initial_heapsize: "256M"
 phoebus_java_max_heapsize: "1024M"
 phoebus_java_heap_tuning_opts: "-XX:MaxHeapFreeRatio=10 -XX:MinHeapFreeRatio=5 -XX:-ShrinkHeapInSteps"
 
-mvn_version: 3.9.14
-mvn_home: "/opt/epics-tools/lib/apache-maven"
-
 epics_services_account: root
 
 # Alarm system the client connects to (preferences.ini). The phoebus_alarm
@@ -47,6 +44,9 @@ olog_webclient_url: "http://localhost:3000"
 # phoebus_save_restore role uses the same variable name, so setting it in a
 # setup file configures client and service.
 save_restore_url: "http://localhost:8081/save-restore"
+
+# ChannelFinder REST API (shared with the channelfinder role)
+channelfinder_url: "http://localhost:8080/ChannelFinder"
 
 # Documentation build: virtualenv location, and the distro's Python package
 # to use where the system python3 is older than 3.11 (Rocky 9, Ubuntu 22.04)

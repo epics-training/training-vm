@@ -7,9 +7,10 @@ galaxy_info:
   description: Olog (electronic logbook) service
   license: EPICS open license
   min_ansible_version: "2.15"
-# Dependencies for Olog: log entries go to Elasticsearch, attachments to
-# MongoDB (Maven for the build comes from the phoebus role's install_maven.yml)
+# Dependencies for Olog: Maven for the build, log entries go to
+# Elasticsearch, attachments to MongoDB
 dependencies:
   - role: java
+  - role: maven
   - role: elasticsearch
   - role: mongodb

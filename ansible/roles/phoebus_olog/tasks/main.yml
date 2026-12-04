@@ -1,13 +1,6 @@
 ---
 # Build Olog from source and run it as a service
 
-# Maven comes from the phoebus role (same installation, if Phoebus is built too)
-- name: Install Maven
-  ansible.builtin.include_role:
-    name: phoebus
-    tasks_from: install_maven.yml
-    public: true
-
 - name: Download Olog {{ olog_version }}
   ansible.builtin.get_url:
     url: "{{ olog_download_url }}"
